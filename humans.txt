@@ -1,0 +1,8 @@
+/* TEAM */
+NIAM — Nexus Investments & Asset Management Group
+Location: Pune, Maharashtra, India
+
+/* SITE */
+Standards: HTML5, CSS3, JavaScript
+Components: Responsive, PWA-ready, schema.org structured data
+Fonts: Fraunces, Instrument Sans, Spline Sans Mono
